@@ -1,0 +1,6 @@
+.tools/
+downloads/
+downloads-test/
+__pycache__/
+*.pyc
+.pytest_cache/
